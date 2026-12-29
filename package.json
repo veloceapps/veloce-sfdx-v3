@@ -17,6 +17,7 @@
     "csv-parse": "^5.0.3",
     "csv-write-stream": "^2.0.0",
     "csv-writer": "^1.6.0",
+    "jsforce": "^1.11.0",
     "open": "^8.4.2",
     "ts-replace-all": "^1.0.0",
     "tslib": "^2",
